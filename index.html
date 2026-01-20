@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Image Gallery</h1>
+
+<div class="filters">
+  <button class="filter-btn active" data-category="all">All</button>
+  <button class="filter-btn" data-category="nature">Nature</button>
+  <button class="filter-btn" data-category="city">City</button>
+  <button class="filter-btn" data-category="tech">Tech</button>
+</div>
+
+<div class="gallery">
+
+  <div class="gallery-item" data-category="nature">
+    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800" alt="Nature">
+  </div>
+
+  <div class="gallery-item" data-category="city">
+    <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?w=800" alt="City">
+  </div>
+
+  <div class="gallery-item" data-category="tech">
+    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="Tech">
+  </div>
+
+  <div class="gallery-item" data-category="nature">
+    <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800" alt="Nature">
+  </div>
+
+  <div class="gallery-item" data-category="city">
+    <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800" alt="City">
+  </div>
+
+  <div class="gallery-item" data-category="tech">
+    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800" alt="Tech">
+  </div>
+
+</div>
+
+<div class="lightbox">
+  <span class="close">&times;</span>
+  <img class="lightbox-img">
+  <button class="prev">&#10094;</button>
+  <button class="next">&#10095;</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
